@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:wordpress": "vite build && node build-wordpress-plugin.js",
     "lint": "eslint .",
     "preview": "vite preview"
   },

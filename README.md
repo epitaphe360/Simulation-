@@ -11,6 +11,23 @@ Application React complète pour simuler le portage salarial en France avec calc
 
 Un simulateur professionnel de portage salarial qui calcule précisément votre salaire net à partir de différents paramètres (TJM, CA, ou salaire cible). L'application propose une interface moderne avec mode sombre, des graphiques interactifs et un export PDF complet.
 
+## 🔌 Plugin WordPress
+
+**Installez facilement sur votre site WordPress !**
+
+Le simulateur est disponible sous forme de plugin WordPress prêt à installer :
+
+- 📦 **Fichier ZIP** : `wordpress-plugin/simulateur-portage-salarial.zip`
+- 📖 **Guide rapide** : Voir [QUICK-START-WORDPRESS.md](QUICK-START-WORDPRESS.md)
+- 📚 **Documentation complète** : Voir [INSTALLATION-WORDPRESS.md](INSTALLATION-WORDPRESS.md)
+
+**Installation en 3 étapes** :
+1. Téléchargez le fichier `wordpress-plugin/simulateur-portage-salarial.zip`
+2. Dans WordPress : **Extensions** > **Ajouter** > **Téléverser**
+3. Utilisez le shortcode `[simulateur_portage]` dans vos pages
+
+✅ Une page "Simulation" est créée automatiquement à l'activation !
+
 ## ✨ Fonctionnalités
 
 ### 🎯 Modes de calcul multiples
